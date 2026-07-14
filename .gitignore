@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.DS_Store
+
+# Runtime database (auto-generated on first run, seeded from /data)
+data-store/db.json
+.env
+.env.local
+.env*.local
